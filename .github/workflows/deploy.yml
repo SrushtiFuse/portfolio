@@ -5,12 +5,13 @@ on:
     branches: [ main, master ]
   workflow_dispatch: {}
 
+# Permissions
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
 jobs:
-  # Permissions
-  permissions:
-    contents: write
-    pages: write
-    id-token: write
   # Build job
   build:
     runs-on: ubuntu-latest
